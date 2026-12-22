@@ -1,0 +1,67 @@
+[
+  {
+    "name": "seeded",
+    "args": [
+      5,
+      0.4,
+      7
+    ],
+    "tolerance": 1e-08,
+    "expected": {
+      "train": [
+        4,
+        0,
+        3
+      ],
+      "test": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "name": "two",
+    "args": [
+      2,
+      0.5,
+      0
+    ],
+    "tolerance": 1e-08,
+    "expected": {
+      "train": [
+        0
+      ],
+      "test": [
+        1
+      ]
+    }
+  },
+  {
+    "name": "too_small",
+    "args": [
+      1,
+      0.2
+    ],
+    "tolerance": 1e-08,
+    "raises": "ValueError"
+  },
+  {
+    "name": "all_test",
+    "args": [
+      5,
+      1.0
+    ],
+    "tolerance": 1e-08,
+    "raises": "ValueError"
+  },
+  {
+    "name": "negative_seed",
+    "args": [
+      5,
+      0.2,
+      -1
+    ],
+    "tolerance": 1e-08,
+    "raises": "ValueError"
+  }
+]

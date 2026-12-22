@@ -1,0 +1,77 @@
+[
+  {
+    "name": "many_to_one",
+    "args": [
+      [
+        {
+          "id": "u",
+          "name": "Ada"
+        }
+      ],
+      [
+        {
+          "user_id": "u",
+          "amount": 2
+        },
+        {
+          "user_id": "u",
+          "amount": 3
+        }
+      ]
+    ],
+    "tolerance": 1e-08,
+    "expected": [
+      {
+        "user_id": "u",
+        "name": "Ada",
+        "amount": 2.0
+      },
+      {
+        "user_id": "u",
+        "name": "Ada",
+        "amount": 3.0
+      }
+    ]
+  },
+  {
+    "name": "duplicate_user",
+    "args": [
+      [
+        {
+          "id": "u",
+          "name": "A"
+        },
+        {
+          "id": "u",
+          "name": "B"
+        }
+      ],
+      []
+    ],
+    "tolerance": 1e-08,
+    "raises": "ValueError"
+  },
+  {
+    "name": "unknown_user",
+    "args": [
+      [],
+      [
+        {
+          "user_id": "x",
+          "amount": 1
+        }
+      ]
+    ],
+    "tolerance": 1e-08,
+    "raises": "ValueError"
+  },
+  {
+    "name": "empty",
+    "args": [
+      [],
+      []
+    ],
+    "tolerance": 1e-08,
+    "expected": []
+  }
+]

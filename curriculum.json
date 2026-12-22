@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "repository": "python-for-ai-engineers",
+  "edition": "0.1.0",
+  "python": ">=3.11",
+  "lessons": [
+    {
+      "id": "01",
+      "title": "Data contracts before data science",
+      "function": "validate_records",
+      "lecture": "lessons/01-validate-records.md",
+      "exercise": "exercises/01_validate_records.py",
+      "cases": "cases/01_validate_records.json"
+    },
+    {
+      "id": "02",
+      "title": "Batching without losing the tail",
+      "function": "batches",
+      "lecture": "lessons/02-batches.md",
+      "exercise": "exercises/02_batches.py",
+      "cases": "cases/02_batches.json"
+    },
+    {
+      "id": "03",
+      "title": "Reproducible splits and leakage boundaries",
+      "function": "split_indices",
+      "lecture": "lessons/03-split-indices.md",
+      "exercise": "exercises/03_split_indices.py",
+      "cases": "cases/03_split_indices.json"
+    },
+    {
+      "id": "04",
+      "title": "Fit preprocessing on training data only",
+      "function": "standardize",
+      "lecture": "lessons/04-standardize.md",
+      "exercise": "exercises/04_standardize.py",
+      "cases": "cases/04_standardize.json"
+    },
+    {
+      "id": "05",
+      "title": "Joins that preserve business totals",
+      "function": "join_events",
+      "lecture": "lessons/05-join-events.md",
+      "exercise": "exercises/05_join_events.py",
+      "cases": "cases/05_join_events.json"
+    }
+  ]
+}

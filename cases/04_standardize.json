@@ -1,0 +1,75 @@
+[
+  {
+    "name": "training_only",
+    "args": [
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        3,
+        101
+      ]
+    ],
+    "tolerance": 1e-08,
+    "expected": {
+      "mean": 2.0,
+      "scale": 1.0,
+      "values": [
+        -1.0,
+        1.0,
+        99.0
+      ]
+    }
+  },
+  {
+    "name": "constant",
+    "args": [
+      [
+        5,
+        5
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "tolerance": 1e-08,
+    "expected": {
+      "mean": 5.0,
+      "scale": 1.0,
+      "values": [
+        0.0,
+        2.0
+      ]
+    }
+  },
+  {
+    "name": "no_apply",
+    "args": [
+      [
+        1,
+        3
+      ],
+      []
+    ],
+    "tolerance": 1e-08,
+    "expected": {
+      "mean": 2,
+      "scale": 1,
+      "values": []
+    }
+  },
+  {
+    "name": "empty_training",
+    "args": [
+      [],
+      [
+        1
+      ]
+    ],
+    "tolerance": 1e-08,
+    "raises": "ValueError"
+  }
+]
