@@ -26,6 +26,9 @@ No dependency installation or account is required. `--solutions` should print 5 
 
 ## Curriculum
 
+![Learning path: contracts, then batches, then reproducibility](assets/learning-path.svg)
+
+
 Each unit follows **understand → implement → test → explain**. Read in order or choose a unit whose prerequisites you can already demonstrate.
 
 | Unit | Lecture and worked example | Exercise | Test contract |
@@ -35,6 +38,13 @@ Each unit follows **understand → implement → test → explain**. Read in ord
 | 03 | [Reproducible splits and leakage boundaries](lessons/03-split-indices.md) | [Implement](exercises/03_split_indices.py) | [Cases](cases/03_split_indices.json) |
 | 04 | [Fit preprocessing on training data only](lessons/04-standardize.md) | [Implement](exercises/04_standardize.py) | [Cases](cases/04_standardize.json) |
 | 05 | [Joins that preserve business totals](lessons/05-join-events.md) | [Implement](exercises/05_join_events.py) | [Cases](cases/05_join_events.json) |
+
+## Explore these ideas on InferenceAI
+
+These related pages extend the local material; the website exercises can have different inputs and test contracts.
+
+- [Programming foundations track](https://theinferenceai.tech/learn/programming-foundations)
+- [Coding problems](https://theinferenceai.tech/problems)
 
 ## How to practice
 
